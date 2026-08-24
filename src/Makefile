@@ -40,7 +40,7 @@ logs:
 	sudo journalctl -u $(SERVICE_NAME) -f
 
 # Set your dlv path here. You can find it by running `which dlv` in your terminal.
-#DLV := "/home/aravindh-14205/go/bin/dlv"
+#DLV := ""
 
 debug-build:
 	go build -buildvcs=false -gcflags="all=-N -l" -o $(BINARY_NAME) .
